@@ -1,0 +1,55 @@
+.body,
+button {
+  display: flex;
+  justify-content: space-between;
+  padding: 1px 0px;
+  background-color: #1851bb;
+  font-weight: bold;
+  border-radius: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color:rgb(141, 177, 245);
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background-color: rgb(187, 169, 136);
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  border-bottom: 2px solid #070606;
+  margin-bottom: 20px;
+}
+
+.post {
+  margin-bottom: 40px;
+  border: 1px solid rgba(255, 99, 71, 0.4);
+  border-radius: 5px;
+  overflow: hidden;
+  background-color: rgb(147, 206, 221);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  background-color: #9255b6;
+  font-weight: bold;
+}
+
+.post img {
+  width: 100%;
+  display: block;
+}
+
+.post p {
+  padding: 15px;
+  margin: 0;
+  font-size: 14px;
+}
